@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=AX Buddy
+Comment=XBT cruise companion
+Exec=ax-buddy
+Icon=ax-buddy
+Terminal=false
+Categories=Science;Utility;
+StartupNotify=true
