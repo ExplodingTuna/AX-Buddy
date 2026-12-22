@@ -43,13 +43,13 @@ Notes and deployments are available immediately. In Cruise Files, save optional 
 
 Default configuration:
 
-| Equipment | Wine COM | Expected USB | Baud |
+| Equipment | Wine COM | Expected USB |
 |---|---|---|---|
-| Transmission | COM7 | ttyUSB1 | 4800, provisional |
-| GPS | COM8 | ttyUSB2 | 4800 |
-| Autolauncher | COM9 | ttyUSB3 | Unconfirmed |
-| Spare | COM10 | ttyUSB4 | Unconfirmed |
-| Weather Station | COM11 | ttyUSB0 | Unconfirmed |
+| Transmission | COM7 | ttyUSB1 |
+| GPS | COM8 | ttyUSB2 |
+| Autolauncher | COM9 | ttyUSB3 |
+| Spare | COM10 | ttyUSB4 |
+| Weather Station | COM11 | ttyUSB0 |
 
 Actual Wine mapping and device existence are checked at runtime. An existing device node does not establish that equipment is communicating.
 
