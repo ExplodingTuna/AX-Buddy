@@ -41,18 +41,6 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Isrc src/estimator.cpp tests/estima
 
 Notes and deployments are available immediately. In Cruise Files, save optional post-cruise details before scanning. Archive copy exports a separate JSON backup. Clear working records preserves the old set in the records list. The default Wine prefix is `~/.wine`. The AMVERSEAS process-match field is a configurable executable-name heuristic and should be verified against the running host processes.
 
-Default configuration:
-
-| Equipment | Wine COM | Expected USB |
-|---|---|---|---|
-| Transmission | COM7 | ttyUSB1 |
-| GPS | COM8 | ttyUSB2 |
-| Autolauncher | COM9 | ttyUSB3 |
-| Spare | COM10 | ttyUSB4 |
-| Weather Station | COM11 | ttyUSB0 |
-
-Actual Wine mapping and device existence are checked at runtime. An existing device node does not establish that equipment is communicating.
-
 The current AX-RDP repository defaults are 192.168.1.80 (host), 192.168.1.1 (Pi Ethernet), and 10.42.0.198 (client). The role is read from /etc/rdp-dual-role/role; the network check reads the local address/interface, pings the configured Pi and client, and checks the XRDP TCP port and established sessions. Configure the shared-folder path to display its local availability. These checks do not change network settings.
 
 AutoFTP defaults:
